@@ -1,0 +1,6 @@
+{
+  "name": "Amix Browser",
+  "description": "Lightweight minimalist Android browser with a built-in Cookie Manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

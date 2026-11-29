@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">متصفح أميكس</string>
+    <string name="app_subtitle">متصفح خفيف ومدير ملفات الارتباط</string>
+
+    <!-- Navigation & Browser Bar -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_forward">تقدم</string>
+    <string name="cd_reload">إعادة تحميل الصفحة</string>
+    <string name="cd_stop">إيقاف التحميل</string>
+    <string name="cd_tabs">الألسنة</string>
+    <string name="cd_menu">القائمة الرئيسية</string>
+    <string name="cd_home">الرئيسية</string>
+    <string name="cd_https_secure">اتصال HTTPS آمن</string>
+    <string name="cd_http_insecure">اتصال HTTP غير مشفر</string>
+    <string name="url_bar_hint">ابحث أو أدخل رابط الموقع</string>
+    <string name="go_action">انتقال</string>
+
+    <!-- Start / Home Page -->
+    <string name="home_title">متصفح أميكس لايت</string>
+    <string name="home_tagline">تصفح سريع وبسيط مع تحكم محلي شفاف بملفات الارتباط.</string>
+    <string name="home_open_cookie_manager">فتح مدير الكوكيز</string>
+    <string name="home_quick_bookmarks">المفضلة</string>
+    <string name="home_no_bookmarks">لا توجد علامات مرجعية بعد. افتح موقعاً واضغط إضافة للمفضلة من القائمة.</string>
+    <string name="home_quick_links">روابط سريعة</string>
+
+    <!-- Main Menu -->
+    <string name="menu_title">قائمة المتصفح</string>
+    <string name="menu_cookie_manager">مدير الكوكيز</string>
+    <string name="menu_cookie_manager_desc">فحص وإدارة ملفات الارتباط لهذا الموقع</string>
+    <string name="menu_add_bookmark">إضافة للمفضلة</string>
+    <string name="menu_remove_bookmark">إزالة من المفضلة</string>
+    <string name="menu_bookmarks">المفضلة</string>
+    <string name="menu_history">السجل</string>
+    <string name="menu_downloads">التنزيلات</string>
+    <string name="menu_new_tab">لسان جديد</string>
+    <string name="menu_desktop_site">وضع سطح المكتب</string>
+    <string name="menu_theme">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="menu_search_engine">محرك البحث</string>
+
+    <!-- Tabs -->
+    <string name="tabs_title">الألسنة المفتوحة (%1$d)</string>
+    <string name="tabs_new">لسان جديد</string>
+    <string name="tabs_close">إغلاق اللسان</string>
+    <string name="tabs_untitled">لسان جديد</string>
+
+    <!-- Bookmarks & History & Downloads -->
+    <string name="bookmarks_title">المفضلة</string>
+    <string name="bookmarks_empty">لا توجد مواقع محفوظة في المفضلة.</string>
+    <string name="history_title">سجل التصفح</string>
+    <string name="history_empty">سجل التصفح فارغ.</string>
+    <string name="history_clear_all">مسح السجل</string>
+    <string name="history_cleared">تم مسح سجل التصفح</string>
+    <string name="downloads_title">التنزيلات</string>
+    <string name="downloads_empty">لم تبدأ أي تنزيلات في هذه الجلسة.</string>
+    <string name="download_confirm_title">تنزيل ملف</string>
+    <string name="download_confirm_message">هل تريد حفظ \"%1$s\" من %2$s عبر مدير التنزيلات؟</string>
+    <string name="download_started">بدأ التنزيل: %1$s</string>
+    <string name="download_failed">تعذر بدء التنزيل</string>
+    <string name="download_button">تنزيل</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="delete">حذف</string>
+    <string name="close">إغلاق</string>
+
+    <!-- Cookie Manager -->
+    <string name="cookie_manager_title">مدير الكوكيز</string>
+    <string name="cookie_refresh">تحديث ملفات الارتباط</string>
+    <string name="cookie_search_hint">ابحث بالاسم أو النطاق أو المسار…</string>
+    <string name="cookie_count_total">الإجمالي: %1$d</string>
+    <string name="cookie_count_filtered">المعروض: %1$d</string>
+    <string name="cookie_mode_detailed">الوضع التفصيلي (GET_COOKIE_INFO)</string>
+    <string name="cookie_mode_fallback">وضع التوافق (الأساسي)</string>
+    <string name="cookie_mode_detailed_desc">يدعم WebView على هذا الجهاز ميزة GET_COOKIE_INFO. يتم عرض خصائص الأمان وتاريخ الانتهاء عند توفرها.</string>
+    <string name="cookie_mode_fallback_desc">ميزة GET_COOKIE_INFO غير مدعومة في إصدار WebView الحالي. يتم استخدام CookieManager.getCookie() الذي يعرض الأسماء والقيم فقط دون النطاق أو المسار أو الانتهاء أو علامات الأمان.</string>
+    <string name="cookie_webview_version">إصدار WebView: %1$s</string>
+    <string name="cookie_filter_all">الكل</string>
+    <string name="cookie_filter_secure">آمن (Secure)</string>
+    <string name="cookie_filter_httponly">HttpOnly</string>
+    <string name="cookie_filter_session">جلسة</string>
+    <string name="cookie_filter_persistent">دائم</string>
+    <string name="cookie_clear_site">مسح الموقع</string>
+    <string name="cookie_clear_all">مسح الكل</string>
+    <string name="cookie_clear_site_title">مسح كوكيز الموقع؟</string>
+    <string name="cookie_clear_site_msg">هل تريد إزالة جميع ملفات الارتباط المرتبطة بالموقع %1$s؟ قد يتم تسجيل خروجك من هذا الموقع.</string>
+    <string name="cookie_clear_all_title">مسح جميع كوكيز المتصفح؟</string>
+    <string name="cookie_clear_all_msg">سيتم حذف جميع ملفات الارتباط لكل المواقع نهائياً وتسجيل الخروج من الجلسات النشطة.</string>
+    <string name="cookie_value_label">القيمة</string>
+    <string name="cookie_value_hidden">مخفية افتراضياً للخصوصية</string>
+    <string name="cookie_reveal_value">إظهار القيمة</string>
+    <string name="cookie_hide_value">إخفاء القيمة</string>
+    <string name="cookie_domain_label">النطاق</string>
+    <string name="cookie_path_label">المسار</string>
+    <string name="cookie_expires_label">الانتهاء</string>
+    <string name="cookie_session_value">جلسة (حتى الإغلاق)</string>
+    <string name="cookie_unavailable">غير متاح</string>
+    <string name="cookie_attr_secure">Secure</string>
+    <string name="cookie_attr_httponly">HttpOnly</string>
+    <string name="cookie_attr_samesite">SameSite: %1$s</string>
+    <string name="cookie_attr_basic_only">الوضع الأساسي (الخصائص غير متاحة)</string>
+    <string name="cookie_empty_site">لا توجد ملفات ارتباط لهذا الرابط.</string>
+    <string name="cookie_empty_filter">لا توجد نتائج مطابقة للبحث أو التصفية.</string>
+    <string name="cookie_non_http">افتح موقع http:// أو https:// لفحص ملفات الارتباط الخاصة به.</string>
+    <string name="cookie_deleted">تم حذف ملف الارتباط: %1$s</string>
+    <string name="cookie_delete_failed">تعذر حذف ملف الارتباط \"%1$s\". قد تتطلب بعض الملفات المقيدة مسح كوكيز الموقع بالكامل.</string>
+    <string name="cookie_site_cleared">تم مسح كوكيز %1$s</string>
+    <string name="cookie_all_cleared">تم مسح جميع كوكيز المتصفح</string>
+    <string name="cookie_local_only_notice">يتم فحص ملفات الارتباط محلياً على جهازك فقط. القيم مخفية افتراضياً ولا تُسجَّل ولا تُرسَل أبداً.</string>
+    <string name="bookmark_added">تم حفظ العلامة المرجعية</string>
+    <string name="bookmark_removed">تمت إزالة العلامة المرجعية</string>
+    <string name="error_scheme_unsupported">نوع الرابط غير مدعوم</string>
+</resources>

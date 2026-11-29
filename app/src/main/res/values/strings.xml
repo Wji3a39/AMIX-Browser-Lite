@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Amix Browser</string>
+    <string name="app_subtitle">Lite Web &amp; Cookie Inspector</string>
+
+    <!-- Navigation & Browser Bar -->
+    <string name="cd_back">Back</string>
+    <string name="cd_forward">Forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_stop">Stop loading</string>
+    <string name="cd_tabs">Tabs</string>
+    <string name="cd_menu">Main menu</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_https_secure">HTTPS connection</string>
+    <string name="cd_http_insecure">Unencrypted HTTP connection</string>
+    <string name="url_bar_hint">Search or enter URL</string>
+    <string name="go_action">Go</string>
+
+    <!-- Start / Home Page -->
+    <string name="home_title">Amix Browser Lite</string>
+    <string name="home_tagline">Fast, minimal browsing with transparent local cookie control.</string>
+    <string name="home_open_cookie_manager">Open Cookie Manager</string>
+    <string name="home_quick_bookmarks">Bookmarks</string>
+    <string name="home_no_bookmarks">No bookmarks yet. Open a site and tap Bookmark in the menu.</string>
+    <string name="home_quick_links">Quick Links</string>
+
+    <!-- Main Menu -->
+    <string name="menu_title">Browser Menu</string>
+    <string name="menu_cookie_manager">Cookie Manager</string>
+    <string name="menu_cookie_manager_desc">Inspect &amp; manage cookies for this site</string>
+    <string name="menu_add_bookmark">Add Bookmark</string>
+    <string name="menu_remove_bookmark">Remove Bookmark</string>
+    <string name="menu_bookmarks">Bookmarks</string>
+    <string name="menu_history">History</string>
+    <string name="menu_downloads">Downloads</string>
+    <string name="menu_new_tab">New Tab</string>
+    <string name="menu_desktop_site">Desktop Mode</string>
+    <string name="menu_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="menu_search_engine">Search Engine</string>
+
+    <!-- Tabs -->
+    <string name="tabs_title">Open Tabs (%1$d)</string>
+    <string name="tabs_new">New Tab</string>
+    <string name="tabs_close">Close tab</string>
+    <string name="tabs_untitled">New Tab</string>
+
+    <!-- Bookmarks & History & Downloads -->
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="bookmarks_empty">No saved bookmarks.</string>
+    <string name="history_title">Browsing History</string>
+    <string name="history_empty">No browsing history yet.</string>
+    <string name="history_clear_all">Clear History</string>
+    <string name="history_cleared">Browsing history cleared</string>
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_empty">No downloads started in this session.</string>
+    <string name="download_confirm_title">Download File</string>
+    <string name="download_confirm_message">Save \"%1$s\" from %2$s using system Download Manager?</string>
+    <string name="download_started">Download started: %1$s</string>
+    <string name="download_failed">Unable to start download</string>
+    <string name="download_button">Download</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+
+    <!-- Cookie Manager -->
+    <string name="cookie_manager_title">Cookie Manager</string>
+    <string name="cookie_refresh">Refresh cookies</string>
+    <string name="cookie_search_hint">Search by name, domain, or path…</string>
+    <string name="cookie_count_total">Total: %1$d</string>
+    <string name="cookie_count_filtered">Showing: %1$d</string>
+    <string name="cookie_mode_detailed">Detailed Mode (GET_COOKIE_INFO)</string>
+    <string name="cookie_mode_fallback">Compatibility Mode (Basic)</string>
+    <string name="cookie_mode_detailed_desc">Runtime WebView supports GET_COOKIE_INFO. Security flags and expiration metadata are displayed when set by the site.</string>
+    <string name="cookie_mode_fallback_desc">WebView GET_COOKIE_INFO is unavailable on this device/WebView version. Falling back to CookieManager.getCookie(), which only exposes cookie names and values without domain, path, expiration, or security flags.</string>
+    <string name="cookie_webview_version">WebView: %1$s</string>
+    <string name="cookie_filter_all">All</string>
+    <string name="cookie_filter_secure">Secure</string>
+    <string name="cookie_filter_httponly">HttpOnly</string>
+    <string name="cookie_filter_session">Session</string>
+    <string name="cookie_filter_persistent">Persistent</string>
+    <string name="cookie_clear_site">Clear Site</string>
+    <string name="cookie_clear_all">Clear All</string>
+    <string name="cookie_clear_site_title">Clear Site Cookies?</string>
+    <string name="cookie_clear_site_msg">Remove all cookies associated with %1$s? You may be signed out of this website.</string>
+    <string name="cookie_clear_all_title">Clear All Browser Cookies?</string>
+    <string name="cookie_clear_all_msg">This permanently deletes all cookies across every website in Amix Browser. Active web sessions will be signed out.</string>
+    <string name="cookie_value_label">Value</string>
+    <string name="cookie_value_hidden">Hidden by default for privacy</string>
+    <string name="cookie_reveal_value">Show cookie value</string>
+    <string name="cookie_hide_value">Hide cookie value</string>
+    <string name="cookie_domain_label">Domain</string>
+    <string name="cookie_path_label">Path</string>
+    <string name="cookie_expires_label">Expires</string>
+    <string name="cookie_session_value">Session (until closed)</string>
+    <string name="cookie_unavailable">Unavailable</string>
+    <string name="cookie_attr_secure">Secure</string>
+    <string name="cookie_attr_httponly">HttpOnly</string>
+    <string name="cookie_attr_samesite">SameSite: %1$s</string>
+    <string name="cookie_attr_basic_only">Basic mode (attributes unavailable)</string>
+    <string name="cookie_empty_site">No cookies found for this URL.</string>
+    <string name="cookie_empty_filter">No cookies match your search or filter.</string>
+    <string name="cookie_non_http">Open an http:// or https:// website to inspect its cookies.</string>
+    <string name="cookie_deleted">Cookie removed: %1$s</string>
+    <string name="cookie_delete_failed">Could not remove cookie \"%1$s\". Some partitioned or host-restricted cookies may require clearing all site cookies.</string>
+    <string name="cookie_site_cleared">Cleared cookies for %1$s</string>
+    <string name="cookie_all_cleared">All browser cookies cleared</string>
+    <string name="cookie_local_only_notice">Cookies are inspected locally on-device. Values are masked by default and never logged or transmitted.</string>
+    <string name="bookmark_added">Bookmark saved</string>
+    <string name="bookmark_removed">Bookmark removed</string>
+    <string name="error_scheme_unsupported">Unsupported link scheme</string>
+</resources>
